@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel Tarif Landmark</title>
+    <style>
+        /* Mengatur font dasar dan tata letak halaman agar tabel di tengah */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* Mengatur tabel utama */
+        .styled-table {
+            border-collapse: collapse; /* Menyatukan border antar sel */
+            width: 80%;
+            max-width: 600px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Mengatur sel header (th) dan sel data (td) */
+        .styled-table th,
+        .styled-table td {
+            border: 1px solid black; /* Memberi border hitam */
+            padding: 12px 15px;      /* Memberi jarak di dalam sel */
+            text-align: left;        /* Rata kiri untuk teks */
+        }
+
+        /* Mengatur baris header secara spesifik */
+        .styled-table thead tr {
+            background-color: #E8E8E8; /* Warna latar abu-abu untuk header */
+            color: #333333;
+            text-align: left;
+            font-weight: bold;         /* Teks tebal untuk header */
+        }
+    </style>
+</head>
+<body>
+
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>KOTA</th>
+                <th>LANDMARK</th>
+                <th>TARIF</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>SEMARANG</td>
+                <td>LAWANG SEWU</td>
+                <td>20000</td>
+            </tr>
+            <tr>
+                <td>YOGYAKARTA</td>
+                <td>PRAMBANAN</td>
+                <td>35000</td>
+            </tr>
+            <tr>
+                <td>MAGELANG</td>
+                <td>BOROBUDUR</td>
+                <td>45000</td>
+            </tr>
+            <tr>
+                <td>SURAKARTA</td>
+                <td>PGS</td>
+                <td>GRATIS</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
